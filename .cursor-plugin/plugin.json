@@ -1,6 +1,9 @@
 {
   "name": "tool-guard",
-  "version": "0.1.0",
-  "description": "Agent plugin for Cursor, Codex, and Claude.",
-  "keywords": ["tools", "guard", "security"]
+  "version": "0.2.0",
+  "description": "Cross-platform agent plugin that enforces safe, auditable tool use across Cursor, Codex, and Claude.",
+  "keywords": ["tools", "guard", "security", "hooks", "policy"],
+  "author": {
+    "name": "Awais-H"
+  }
 }

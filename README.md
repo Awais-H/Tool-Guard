@@ -20,6 +20,10 @@ Bare-bones agent plugin scaffold for **Cursor**, **Codex**, and **Claude**.
 └── .claude/                     # Claude Code mirrors (skills, agents, commands, hooks)
 ```
 
+## Mission
+
+Tool Guard enforces safe, auditable tool use before agents execute shell commands, file edits, or MCP calls — with a single plugin surface for Cursor, Codex, and Claude Code.
+
 ## Status
 
-Scaffold only — no behavior implemented yet.
+Foundational scaffold in place; policy enforcement hooks coming next.
